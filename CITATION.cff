@@ -1,0 +1,31 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: goal setting theory formalisation
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Otto
+    family-names: Giesder
+  - given-names: Clara
+    family-names: Schreiner
+  - given-names: Sky
+    family-names: Schoßmeier
+  - given-names: Kaito
+    family-names: Beulen
+identifiers:
+  - type: url
+    value: 'https://github.com/ottogie/goal_setting_SOCK'
+    description: Git Hub Page
+repository-code: 'https://github.com/ottogie/goal_setting_SOCK'
+url: 'https://github.com/ottogie/goal_setting_SOCK'
+abstract: >-
+  This repo is for the formalisation of the goal setting
+  theory of Locke and Latham.
+license: CC0-1.0
+commit: GSTF
+version: 0.1.0
+date-released: '2027-12-11'
